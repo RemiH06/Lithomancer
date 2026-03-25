@@ -47,7 +47,7 @@ My approach for earthquake prediction using ML models (Random Forest, SVM, CNN 1
 
 ```
 lithomancer/
-├── earthquake_pipeline.py   # Main notebook (convert to .ipynb)
+├── earthquake_pipeline.ipynb   # Main notebook (convert to .ipynb)
 ├── funky.py                 # Utility functions (cleaning, models, metrics)
 ├── groudon.xlsx             # Seismic dataset (SSN/UNAM)
 ├── models/                  # Saved models (auto-generated on first run)
